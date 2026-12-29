@@ -20,4 +20,4 @@ M.Sc. student at Technische Hochschule Ingolstadt (THI), Germany. I build AI age
 
 - Master's thesis on automatic 3D labeling of distant objects in LiDAR data
 
-中文 · English · Deutsch (learning)
+中文 · English · Deutsch
