@@ -12,7 +12,7 @@ M.Sc. student at Technische Hochschule Ingolstadt (THI), Germany. I build AI age
 
 ## Hackathons
 
-<img src="images/tum-hackathon-2026.jpg" height="280" alt="Our team at the TUM Blockchain Conference 26 hackathon"> <img src="images/ai-robotics-hackathon-2026.jpg" height="280" alt="Our team at the AI and Robotics Hackathon 2026">
+<img src="images/tum-hackathon-2026.jpg" width="62%" alt="Our team at the TUM Blockchain Conference 26 hackathon"> <img src="images/ai-robotics-hackathon-2026.jpg" width="35%" alt="Our team at the AI and Robotics Hackathon 2026">
 
 *Left: TUM Blockchain Conference 26 hackathon (Treasury Guard). Right: AI and Robotics Hackathon 2026 (Feature Select).*
 
