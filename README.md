@@ -8,13 +8,13 @@ M.Sc. student at Technische Hochschule Ingolstadt (THI), Germany. I build AI age
 - **[SatsPet](https://github.com/Brezn610/BSV_pet)**: an AI pet that is easy to trick on purpose, with a guardian in its wallet that blocks bad payments. An earlier prototype of the same idea.
 - **[Snowfall theme](https://github.com/Brezn610/snowfall-theme)**: a Claude Code theme where the snow gets deeper as the context window fills up.
 - **[my-llm-chat](https://github.com/Brezn610/my-llm-chat)**: a chat app with streaming, function calling and saved conversations (Next.js, Vercel AI SDK, DeepSeek, Supabase).
-- **[Feature Select](https://github.com/Brezn610/feature-select)**: lets people without a technical background set up a new product label for an AI camera system by themselves. They open the label, drag three boxes and click export: no code, no image editing. The tool shows right away if the camera would have blind spots. My part of our team project at the AI and Robotics Hackathon 2026.
+- **[Time Series Model for Visual Inspection](https://github.com/Brezn610/feature-select)**: our team project for the Siemens AG challenge at the AI and Robotics Hackathon 2026. I built the label setup tool. It is designed so that people without a technical background can set up a new product label for an AI camera system by themselves: open the label, drag three boxes, click export. No code, no image editing. The tool shows right away if the camera would have blind spots.
 
 ## Hackathons
 
 <img src="images/tum-hackathon-2026.jpg" width="43.5%" alt="Our team at the TUM Blockchain Conference 26 hackathon"> <img src="images/ai-robotics-hackathon-2026.jpg" width="24.5%" alt="Our team at the AI and Robotics Hackathon 2026"> <img src="images/ai-robotics-certificate.png" width="28.5%" alt="Certificate: AI and Robotics Hackathon 2026, Senqi Cai, Siemens challenge Time Series Model for Visual Inspection">
 
-*From left: TUM Blockchain Conference 26 hackathon (Treasury Guard), AI and Robotics Hackathon 2026 (Feature Select), and my certificate from it.*
+*From left: TUM Blockchain Conference 26 hackathon (Treasury Guard), AI and Robotics Hackathon 2026 (Time Series Model for Visual Inspection), and my certificate from it.*
 
 ## Currently
 
