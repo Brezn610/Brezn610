@@ -8,6 +8,13 @@ M.Sc. student at Technische Hochschule Ingolstadt (THI), Germany. I build AI age
 - **[SatsPet](https://github.com/Brezn610/BSV_pet)**: an AI pet that is easy to trick on purpose, with a guardian in its wallet that blocks bad payments. An earlier prototype of the same idea.
 - **[Snowfall theme](https://github.com/Brezn610/snowfall-theme)**: a Claude Code theme where the snow gets deeper as the context window fills up.
 - **[my-llm-chat](https://github.com/Brezn610/my-llm-chat)**: a chat app with streaming, function calling and saved conversations (Next.js, Vercel AI SDK, DeepSeek, Supabase).
+- **[Feature Select](https://github.com/Brezn610/feature-select)**: draw three boxes on a can label to get box prompts for SAM and a 360° coverage check. My part of our team project at the AI and Robotics Hackathon 2026.
+
+## Hackathons
+
+<img src="images/tum-hackathon-2026.jpg" height="280" alt="Our team at the TUM Blockchain Conference 26 hackathon"> <img src="images/ai-robotics-hackathon-2026.jpg" height="280" alt="Our team at the AI and Robotics Hackathon 2026">
+
+*Left: TUM Blockchain Conference 26 hackathon (Treasury Guard). Right: AI and Robotics Hackathon 2026 (Feature Select).*
 
 ## Currently
 
