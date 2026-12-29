@@ -4,11 +4,11 @@ M.Sc. student at Technische Hochschule Ingolstadt (THI), Germany. I build AI age
 
 ## Projects
 
+- **[Time Series Model for Visual Inspection](https://github.com/Brezn610/feature-select)**: our team project for the Siemens AG challenge at the AI and Robotics Hackathon 2026. I built the label setup tool. It is designed so that people without a technical background can set up a new product label for an AI camera system by themselves: open the label, drag three boxes, click export. No code, no image editing. The tool shows right away if the camera would have blind spots.
 - **[Treasury Guard](https://github.com/Brezn610/bsv_hackathon)**: lets an AI agent pay for APIs without giving it full control of the wallet. A smart contract sets the budget, an independent watcher co-signs each withdrawal, and a guardian checks every payment. Team project at the TUM Blockchain & AI Hackathon 2026; I worked mainly on the agent, guardian and watcher in [`bsv/`](https://github.com/Brezn610/bsv_hackathon/tree/HEAD/bsv).
 - **[SatsPet](https://github.com/Brezn610/BSV_pet)**: an AI pet that is easy to trick on purpose, with a guardian in its wallet that blocks bad payments. An earlier prototype of the same idea.
 - **[Snowfall theme](https://github.com/Brezn610/snowfall-theme)**: a Claude Code theme where the snow gets deeper as the context window fills up.
 - **[my-llm-chat](https://github.com/Brezn610/my-llm-chat)**: a chat app with streaming, function calling and saved conversations (Next.js, Vercel AI SDK, DeepSeek, Supabase).
-- **[Time Series Model for Visual Inspection](https://github.com/Brezn610/feature-select)**: our team project for the Siemens AG challenge at the AI and Robotics Hackathon 2026. I built the label setup tool. It is designed so that people without a technical background can set up a new product label for an AI camera system by themselves: open the label, drag three boxes, click export. No code, no image editing. The tool shows right away if the camera would have blind spots.
 
 ## Hackathons
 
